@@ -8,7 +8,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=27&duration=1600&pause=350&color=009FFF&center=true&vCenter=true&width=700&height=60&lines=Hi+There!+%F0%9F%91%8B;I'm+Mohid!;Data+Scientist...;AI+Engineer!" />
+<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=27&duration=1800&pause=700&color=009FFF&center=true&vCenter=true&width=700&height=60&lines=Hi+There!+%F0%9F%91%8B;I'm+Mohid!;Data+Scientist...;AI+Engineer...;Cloud+Data+Engineer!" />
 
 </div>
 
@@ -36,7 +36,9 @@
 
 🌱 &nbsp;Learning &nbsp;&nbsp;
 ![](https://img.shields.io/badge/Advanced_CV-FF2D78?style=flat-square&labelColor=13002a)&nbsp;
-![](https://img.shields.io/badge/LLM_Engineering-FF2D78?style=flat-square&labelColor=13002a)
+![](https://img.shields.io/badge/LLM_Engineering-FF2D78?style=flat-square&labelColor=13002a)&nbsp;
+![](https://img.shields.io/badge/Multimodal_AI-FF2D78?style=flat-square&labelColor=13002a)&nbsp;
+![](https://img.shields.io/badge/Cloud_Data_Engineering-FF2D78?style=flat-square&labelColor=13002a)
 
 <br/>
 
@@ -61,13 +63,15 @@
 
 <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv,sklearn&theme=dark" height="42" />
 <img src="https://skillicons.dev/icons?i=react,nodejs,fastapi,flask,flutter&theme=dark" height="42" />
+<img src="https://skillicons.dev/icons?i=aws,azure,kafka,docker,nginx,linux&theme=dark" height="42" />
 <img src="https://skillicons.dev/icons?i=postgresql,mongodb,firebase,mysql,sqlite&theme=dark" height="42" />
-<img src="https://skillicons.dev/icons?i=cpp,java,js,dart,r,git,github,vscode,aws&theme=dark" height="42" />
+<img src="https://skillicons.dev/icons?i=cpp,java,ts,js,dart,r,git,github,vscode&theme=dark" height="42" />
+<img src="./assets/data-stack.svg" height="42" alt="Snowflake, Databricks, Power BI, SQL Server, Oracle, LangChain, Hugging Face, Qiskit" />
 
 <br/>
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=21&duration=1600&pause=350&color=009FFF&center=true&vCenter=true&width=420&height=44&lines=Deep+Learning;Computer+Vision;Python;Data+Science;RAG+Pipelines" />
+<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=21&duration=1800&pause=600&color=009FFF&center=true&vCenter=true&width=460&height=44&lines=Deep+Learning;Computer+Vision;Multimodal+AI;LLM+Engineering;Data+Engineering;Cloud+Pipelines;Business+Intelligence" />
 
 <br/>
 
